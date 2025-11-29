@@ -1,0 +1,27 @@
+{
+	"name": "tg_proccess_storymovie",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "master_process",
+					"type": "PipelineReference"
+				},
+				"parameters": {
+					"p_file_date": "2024-12-30"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Week",
+				"interval": 1,
+				"startTime": "2025-11-29T10:53:00",
+				"timeZone": "Central Standard Time (Mexico)"
+			}
+		}
+	}
+}

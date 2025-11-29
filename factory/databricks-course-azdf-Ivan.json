@@ -1,0 +1,9 @@
+{
+	"name": "databricks-course-azdf-Ivan",
+	"location": "mexicocentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d3e28495-16a4-4fd6-a8d8-c927ed13365a",
+		"tenantId": "0bce20c1-26f2-4976-9d38-dd98a122d1b5"
+	}
+}
